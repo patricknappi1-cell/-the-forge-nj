@@ -344,7 +344,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
     letter-spacing:0;
   }
 }
-.calendar-details{margin-top:32px;border-top:1px solid var(--line);padding-top:24px}
 .calendar-details h3{font-size:24px;margin:0 0 20px}
 .calendar-details article{scroll-margin-top:100px;padding:16px 0;border-bottom:1px solid var(--line)}
 .calendar-details h4{font-size:18px;margin:0 0 10px}
@@ -406,6 +405,21 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
 #christmas-at-the-forge .christmas-cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 #christmas-at-the-forge .christmas-cta-row .btn{font-size:12px;text-align:center}
 @media(max-width:680px){#christmas-at-the-forge .christmas-cta-row .btn{width:100%}}
+
+.christmas-home-callout{background:var(--charcoal);border-block:1px solid var(--line);padding:16px 0}
+.christmas-home-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px}
+.christmas-home-callout h2{font-size:clamp(18px,3vw,24px);line-height:1.2;margin:0 0 4px}
+.christmas-home-callout p{margin:0;color:var(--light-grey);font-size:14px}
+.christmas-home-callout .btn{text-align:center}
+@media(max-width:520px){.christmas-home-callout .btn{width:100%}}
+
+.january-calendar-heading{display:flex;flex-direction:column;justify-content:center;padding:26px 22px;background:#101010;border-top:3px solid var(--red)}
+.january-calendar-heading .eyebrow{margin:0 0 8px;font-size:10px;letter-spacing:2px}
+.january-calendar-heading h3{color:#fff;font-size:clamp(22px,3.4vw,30px);line-height:1.1;margin:0 0 16px}
+.january-calendar-heading ul{list-style:none;padding:0;margin:0;color:var(--light-grey);font-size:13px}
+.january-calendar-heading li+li{margin-top:9px}
+.january-calendar-heading li strong{display:block;color:#fff}
+@media(max-width:900px){.january-calendar-heading{padding:17px 15px}.january-calendar-heading li strong{display:inline;margin-right:5px}}
 </style>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
@@ -445,6 +459,16 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
   </div>
 </section>
 
+<aside class="christmas-home-callout" aria-labelledby="christmas-home-title">
+  <div class="container christmas-home-inner">
+    <div>
+      <h2 id="christmas-home-title">Christmas at The Forge</h2>
+      <p>Kids event &middot; Friday, Dec. 11 &middot; 5:30–7:30 PM</p>
+    </div>
+    <a class="btn primary" href="christmas-at-the-forge-signup.html">SIGN UP FOR CHRISTMAS</a>
+  </div>
+</aside>
+
 <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="forge-jesus-loves-you.jpg" aria-hidden="true">
   <source src="forge-homepage-hero-12sec-v2.mp4" type="video/mp4">
@@ -470,14 +494,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
   <div class="container strip-items"><strong>PRAY</strong><i></i><strong>STUDY</strong><i></i><strong>WORSHIP</strong><i></i><strong>TRAIN</strong><i></i><strong>LEAD</strong><i></i><strong>SERVE</strong></div>
 </div>
 </section>
-
-<div style="width:100%; aspect-ratio:7/1; overflow:hidden;">
-  <img
-  src="Happy%20Thanksgiving%20Harvest%20Blessings.png"
-    alt="Happy Thanksgiving to you and your loved ones!"
-    style="display:block; width:100%; height:100%; object-fit:cover; object-position:center 40%;"
-  >
-</div>
 
   <section class="section about" id="about">
   <div class="container split">
@@ -572,8 +588,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
       <p>Special gatherings may include worship, teaching, testimonies, physical challenges, prayer, confession, baptism and times of response to God.</p>
     </div>
 
-<article id="forge-giving" class="event-feature"><a class="event-image" href="forge-giving.html"><img src="forge-giving-2026.png" alt="Forge-giving approved flyer: November 29 at 5:00 PM, ADULTS ONLY" style="height:auto;object-fit:contain"></a><div class="event-copy"><span>SUNDAY, NOVEMBER 29 · 5:00 PM</span><h3>FORGE-GIVING</h3><p>A Thanksgiving Celebration</p><p><strong>ADULTS ONLY</strong><br>Please bring a covered dish.</p><a class="btn primary" href="forge-giving-signup.html">CLICK HERE TO SIGN UP</a></div></article>
-
     <!-- Christmas at The Forge — December 11, 2026 -->
     <article id="christmas-at-the-forge" class="event-feature">
       <a class="event-image christmas-event-image" href="christmas-at-the-forge-signup.html" aria-label="Sign up for the Christmas at The Forge kids event">
@@ -612,17 +626,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
       
       <article class="calendar-month">
         <div class="month-art">
-          <img src="https://theforgenj.com/events-november-2026.jpg" alt="November 2026 seasonal artwork">
-        </div>
-        <div class="month-calendar-wrap">
-          <div class="month-calendar" aria-label="November 2026 calendar">
-            <div class="calendar-dow">SUN</div><div class="calendar-dow">MON</div><div class="calendar-dow">TUE</div><div class="calendar-dow">WED</div><div class="calendar-dow">THU</div><div class="calendar-dow">FRI</div><div class="calendar-dow">SAT</div>
-            <div class="calendar-day"><div class="day-number">1</div></div><div class="calendar-day"><div class="day-number">2</div></div><div class="calendar-day"><div class="day-number">3</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">4</div><div class="calendar-event"><strong>Women’s Bible Study — Colossians (2/4)</strong><span>7:30 PM</span><a class="calendar-more" href="#colossians-series">MORE INFO</a></div></div><div class="calendar-day"><div class="day-number">5</div></div><div class="calendar-day"><div class="day-number">6</div></div><div class="calendar-day"><div class="day-number">7</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">8</div></div><div class="calendar-day"><div class="day-number">9</div></div><div class="calendar-day"><div class="day-number">10</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">11</div><div class="calendar-event"><strong>Women’s Bible Study — Colossians (3/4)</strong><span>7:30 PM</span><a class="calendar-more" href="#colossians-series">MORE INFO</a></div></div><div class="calendar-day"><div class="day-number">12</div></div><div class="calendar-day"><div class="day-number">13</div></div><div class="calendar-day"><div class="day-number">14</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">15</div></div><div class="calendar-day"><div class="day-number">16</div></div><div class="calendar-day"><div class="day-number">17</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">18</div><div class="calendar-event"><strong>Women’s Bible Study — Colossians (4/4)</strong><span>7:30 PM</span><a class="calendar-more" href="#colossians-series">MORE INFO</a></div><div class="calendar-event"><strong>Galsgiving</strong><span>7:30 PM</span><a class="calendar-more" href="#galsgiving">MORE INFO</a></div></div><div class="calendar-day"><div class="day-number">19</div></div><div class="calendar-day"><div class="day-number">20</div></div><div class="calendar-day"><div class="day-number">21</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">22</div></div><div class="calendar-day"><div class="day-number">23</div></div><div class="calendar-day"><div class="day-number">24</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">25</div><div class="calendar-event"><strong>House Prayer Night at CTI Church</strong><span>Everyone is encouraged to attend!</span><a class="calendar-more" href="#cti-prayer-night">MORE INFO</a></div></div><div class="calendar-day has-holiday"><div class="day-number">26</div><div class="calendar-holiday">Thanksgiving</div></div><div class="calendar-day"><div class="day-number">27</div></div><div class="calendar-day"><div class="day-number">28</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">29</div><div class="calendar-event"><strong>Forge-giving</strong><span>5:00 PM · Adults Only</span><a class="calendar-more" href="forge-giving.html">MORE INFO</a><a class="calendar-more" href="forge-giving-signup.html">SIGN UP</a></div></div><div class="calendar-day"><div class="day-number">30</div></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div>
-          </div>
-        </div>
-      </article>
-      <article class="calendar-month">
-        <div class="month-art">
           <img src="https://theforgenj.com/events-december-2026.jpg" alt="December 2026 seasonal artwork">
         </div>
         <div class="month-calendar-wrap">
@@ -632,25 +635,66 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
           </div>
         </div>
       </article>
+      <article class="calendar-month january-calendar">
+        <div class="january-calendar-heading">
+          <p class="eyebrow">THE FORGE CALENDAR</p>
+          <h3>JANUARY 2027</h3>
+          <ul aria-label="Weekly schedule">
+            <li><strong>Tuesday</strong> Men’s Worship &amp; Prayer, 7:30 PM</li>
+            <li><strong>Wednesday</strong> Women’s Bible Study, 7:30 PM</li>
+            <li><strong>Saturday</strong> Men’s Workout, 5:30 AM; Men’s Bible Study, 6:30 AM</li>
+          </ul>
+        </div>
+        <div class="month-calendar-wrap">
+          <div class="month-calendar" aria-label="January 2027 calendar">
+            <div class="calendar-dow">SUN</div><div class="calendar-dow">MON</div><div class="calendar-dow">TUE</div><div class="calendar-dow">WED</div><div class="calendar-dow">THU</div><div class="calendar-dow">FRI</div><div class="calendar-dow">SAT</div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day has-holiday"><div class="day-number">1</div><div class="calendar-holiday">New Year’s Day</div></div>
+            <div class="calendar-day"><div class="day-number">2</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Men’s Bible Study</strong><span>6:30 AM</span></div></div>
+            <div class="calendar-day"><div class="day-number">3</div></div>
+            <div class="calendar-day"><div class="day-number">4</div></div>
+            <div class="calendar-day"><div class="day-number">5</div><div class="calendar-event"><strong>Men’s Worship &amp; Prayer</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">6</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">7</div></div>
+            <div class="calendar-day"><div class="day-number">8</div></div>
+            <div class="calendar-day"><div class="day-number">9</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Men’s Bible Study</strong><span>6:30 AM</span></div></div>
+            <div class="calendar-day"><div class="day-number">10</div></div>
+            <div class="calendar-day"><div class="day-number">11</div></div>
+            <div class="calendar-day"><div class="day-number">12</div><div class="calendar-event"><strong>Men’s Worship &amp; Prayer</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">13</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">14</div></div>
+            <div class="calendar-day"><div class="day-number">15</div></div>
+            <div class="calendar-day"><div class="day-number">16</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Men’s Bible Study</strong><span>6:30 AM</span></div></div>
+            <div class="calendar-day"><div class="day-number">17</div></div>
+            <div class="calendar-day"><div class="day-number">18</div></div>
+            <div class="calendar-day"><div class="day-number">19</div><div class="calendar-event"><strong>Men’s Worship &amp; Prayer</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">20</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">21</div></div>
+            <div class="calendar-day"><div class="day-number">22</div></div>
+            <div class="calendar-day"><div class="day-number">23</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Men’s Bible Study</strong><span>6:30 AM</span></div></div>
+            <div class="calendar-day"><div class="day-number">24</div></div>
+            <div class="calendar-day"><div class="day-number">25</div></div>
+            <div class="calendar-day"><div class="day-number">26</div><div class="calendar-event"><strong>Men’s Worship &amp; Prayer</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">27</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div>
+            <div class="calendar-day"><div class="day-number">28</div></div>
+            <div class="calendar-day"><div class="day-number">29</div></div>
+            <div class="calendar-day"><div class="day-number">30</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Men’s Bible Study</strong><span>6:30 AM</span></div></div>
+            <div class="calendar-day"><div class="day-number">31</div></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div>
+          </div>
+        </div>
+      </article>
     </div>
   
-    <div class="calendar-details" aria-label="Women’s fall gathering details">
-      <h3>Women’s Fall Gatherings</h3>
-      <article id="cti-prayer-night"><h4>November 25 — House Prayer Night at CTI Church</h4><p>Everyone is encouraged to join House Prayer at CTI Church instead of meeting at The Forge. Let’s come together in prayer!</p><p><strong>CTI Church:</strong> 1111 Preakness Ave #1, Wayne, NJ 07470.</p></article>
-      <article id="colossians-series"><h4>October 28–November 18 — Four-Week Colossians Series</h4><p>Join our women’s Bible study at The Forge on October 28, November 4, November 11, and November 18 at 7:30 PM. This four-week series focuses on the supremacy of Christ, our identity in Him, gratitude, and living a Christ-centered life.</p></article>
-      <article id="galsgiving"><h4>November 18 — Galsgiving 🤍</h4><p>Let’s be thankful, comfortable in our fall-themed pajamas, and hungry for God’s Word (and food!). Everyone bring a dish so we can eat, chitchat, and praise the Lord together at The Forge on Wednesday, November 18 at 7:30 PM, alongside our final Colossians study.</p><div class="potluck">
-<h5>Galsgiving Dish Signup — November 18</h5><p>Wednesday, November 18 at 7:30 PM at The Forge. Add your name and dish below. Your entry will be visible to everyone visiting this page.</p>
-<form id="potluck-form">
-<label for="potluck-name">Your name</label><input id="potluck-name" name="name" autocomplete="name" maxlength="80" required>
-<label for="potluck-dish">Dish you’re bringing</label><input id="potluck-dish" name="dish" maxlength="160" placeholder="For example: baked ziti or apple pie" required>
-<div class="potluck-trap" aria-hidden="true"><label>Leave this blank<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<button id="potluck-submit" class="btn primary" type="submit">SIGN UP TO BRING A DISH</button>
-</form><p id="potluck-status" role="status" aria-live="polite"></p>
-<div class="potluck-list-head"><h5>The running dish list <span id="potluck-count"></span></h5><button id="potluck-refresh" type="button">Refresh list</button></div>
-<p id="potluck-list-status" role="status">Loading the dish list…</p>
-<div class="potluck-table-wrap"><table id="potluck-table" hidden><thead><tr><th scope="col">Name</th><th scope="col">Dish</th></tr></thead><tbody id="potluck-rows"></tbody></table></div>
-<p>Need to change your dish? <a href="mailto:info@theforgenj.com?subject=Galsgiving%20dish%20change">Contact The Forge</a>.</p></div></article>
-    </div>
 </div>
 </section>
 
@@ -869,42 +913,7 @@ const btn=document.querySelector('.menu-toggle');const nav=document.querySelecto
 })();
 </script>
 
-<script>
-(function(){
-const endpoint="https://zgzzuccnlopbkdbsckze.supabase.co/rest/v1/galsgiving_signups";
-const headers={apikey:"sb_publishable_kXlM1-FcCSiKUVmtmiMDyw_6PM-Dama"};
-const form=document.getElementById('potluck-form'),submit=document.getElementById('potluck-submit'),status=document.getElementById('potluck-status'),listStatus=document.getElementById('potluck-list-status'),rows=document.getElementById('potluck-rows'),table=document.getElementById('potluck-table'),refresh=document.getElementById('potluck-refresh');
-let loading=false;
-async function request(url,options={}){return fetch(url,{...options,signal:AbortSignal.timeout(15000)});}
-async function loadList(){
- if(loading)return;loading=true;refresh.disabled=true;
- try{
- const res=await request(endpoint+'?select=name,dish,created_at&order=created_at.asc',{headers,cache:'no-store'});
- if(!res.ok)throw new Error('load');
- const entries=await res.json();rows.replaceChildren();
- for(const entry of entries){const tr=document.createElement('tr');for(const field of ['name','dish']){const td=document.createElement('td');td.textContent=entry[field];tr.append(td);}rows.append(tr);}
- document.getElementById('potluck-count').textContent='('+entries.length+')';
- table.hidden=!entries.length;listStatus.textContent=entries.length?'':'No dishes yet—be the first to sign up!';
- }catch(e){listStatus.textContent='Couldn’t refresh the dish list. Please tap Refresh list to try again.';}
- finally{loading=false;refresh.disabled=false;}
-}
-form.addEventListener('submit',async function(e){
- e.preventDefault();if(form.elements.website.value)return;
- const name=form.elements.name.value.trim(),dish=form.elements.dish.value.trim();
- if(!name||!dish){status.textContent='Please enter your name and dish.';return;}
- submit.disabled=true;submit.textContent='SAVING…';status.textContent='';
- try{
- const res=await request(endpoint,{method:'POST',headers:{...headers,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({name,dish})});
- if(res.status===409){status.textContent='That name and dish are already on the list.';await loadList();return;}
- if(!res.ok)throw new Error('save');
- form.reset();status.textContent='You’re signed up for Galsgiving on November 18 at 7:30 PM! Thank you for bringing a dish.';await loadList();
- }catch(e){status.textContent='We couldn’t confirm your signup. Refresh the list to check before trying again. Your details are still here.';}
- finally{submit.disabled=false;submit.textContent='SIGN UP TO BRING A DISH';}
-});
-refresh.addEventListener('click',loadList);document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadList();});
-setInterval(()=>{if(!document.hidden)loadList();},30000);loadList();
-})();
-</script>
+
 
 
 </body>
