@@ -1,17 +1,6 @@
 <!doctype html>
 <html lang="en">
-.forge-holiday-banner {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  line-height: 0;
-}
-
-.forge-holiday-banner img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-  <head>
+<head>
   <meta property="og:title" content="The Forge NJ">
 <meta property="og:description" content="Men seeking God. Building brotherhood. Growing stronger in faith.">
 
@@ -93,7 +82,8 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
 .gallery-grid figure:hover img{transform:scale(1.025)}
 @media(max-width:900px){.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:260px}.gallery-grid figure.g-wide{grid-column:span 2}}
 @media(max-width:600px){.gallery-grid{grid-template-columns:1fr;grid-auto-rows:300px}.gallery-grid figure.g-wide{grid-column:auto}}
-  
+
+
 .training-video{background:#090909}
 .training-video .video-head{display:grid;grid-template-columns:1fr .7fr;gap:60px;align-items:end;margin-bottom:38px}
 .training-video .video-head p:last-child{color:#aaa;font-size:18px}
@@ -430,6 +420,9 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
 .january-calendar-heading li+li{margin-top:9px}
 .january-calendar-heading li strong{display:block;color:#fff}
 @media(max-width:900px){.january-calendar-heading{padding:17px 15px}.january-calendar-heading li strong{display:inline;margin-right:5px}}
+
+.forge-holiday-banner{width:100%;line-height:0;overflow:hidden}
+.forge-holiday-banner img{display:block;width:100%;height:auto;object-fit:contain}
 </style>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
@@ -478,12 +471,11 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
     <a class="btn primary" href="christmas-at-the-forge-signup.html">SIGN UP FOR CHRISTMAS</a>
   </div>
 </aside>
+
 <div class="forge-holiday-banner">
-  <img
-    src="/The%20Forge%20Bethlehem%20star%20Christmas%20banner.png"
-    alt="Merry Christmas and Happy New Year from The Forge, with the nativity and Isaiah 9:6"
-  >
+  <img src="./The%20Forge%20Bethlehem%20star%20Christmas%20banner.png" alt="Merry Christmas and Happy New Year from The Forge, with the nativity and Isaiah 9:6">
 </div>
+
 <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="forge-jesus-loves-you.jpg" aria-hidden="true">
   <source src="forge-homepage-hero-12sec-v2.mp4" type="video/mp4">
