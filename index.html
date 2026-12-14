@@ -384,34 +384,13 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
 .contact-status.show{display:block}
 #contact-submit:disabled{opacity:.65;cursor:wait}
 
-/* Christmas at The Forge kids event */
-#christmas-at-the-forge .christmas-event-image {min-height:0;background:#09293e;display:flex;align-items:center;justify-content:center;overflow:hidden}
-#christmas-at-the-forge .christmas-event-image img {display:block;width:100%;height:auto;max-height:660px;object-fit:contain;filter:none}
-#christmas-at-the-forge .christmas-event-image:hover img {filter:none}
-#christmas-at-the-forge .event-copy h3 {font-size:clamp(32px,4vw,48px);line-height:1.05}
-#christmas-at-the-forge .event-copy p {line-height:1.6;margin-bottom:20px}
-#christmas-at-the-forge .event-copy p strong {color:#fff}
+/* December 11 calendar entry */
+#christmas-at-the-forge{scroll-margin-top:110px}
 .calendar-event.christmas-kids-event {background:rgba(20,106,67,.23);border:2px solid #2ca871;padding:5px}
-.calendar-event.christmas-kids-event .calendar-more {background:#197446;border-color:#197446}
-.calendar-event.christmas-kids-event .calendar-more:hover {background:#0c5830}
-@media(max-width:900px) {#christmas-at-the-forge .christmas-event-image img {max-height:none}}
 @media(max-width:600px) {
  .calendar-event.christmas-kids-event {padding:3px 2px;margin:2px 0}
  .calendar-event.christmas-kids-event strong {font-size:7px;line-height:1.1}
- .calendar-event.christmas-kids-event .calendar-more {padding:3px 0}
 }
-
-/* Christmas event buttons only — signup lives on a separate page */
-#christmas-at-the-forge .christmas-cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-#christmas-at-the-forge .christmas-cta-row .btn{font-size:12px;text-align:center}
-@media(max-width:680px){#christmas-at-the-forge .christmas-cta-row .btn{width:100%}}
-
-.christmas-home-callout{background:var(--charcoal);border-block:1px solid var(--line);padding:16px 0}
-.christmas-home-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px}
-.christmas-home-callout h2{font-size:clamp(18px,3vw,24px);line-height:1.2;margin:0 0 4px}
-.christmas-home-callout p{margin:0;color:var(--light-grey);font-size:14px}
-.christmas-home-callout .btn{text-align:center}
-@media(max-width:520px){.christmas-home-callout .btn{width:100%}}
 
 .january-calendar-heading{display:flex;flex-direction:column;justify-content:center;padding:26px 22px;background:#101010;border-top:3px solid var(--red)}
 .january-calendar-heading .eyebrow{margin:0 0 8px;font-size:10px;letter-spacing:2px}
@@ -461,16 +440,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
     </div>
   </div>
 </section>
-
-<aside class="christmas-home-callout" aria-labelledby="christmas-home-title">
-  <div class="container christmas-home-inner">
-    <div>
-      <h2 id="christmas-home-title">Christmas at The Forge</h2>
-      <p>Kids event &middot; Friday, Dec. 11 &middot; 5:30–7:30 PM</p>
-    </div>
-    <a class="btn primary" href="christmas-at-the-forge-signup.html">SIGN UP FOR CHRISTMAS</a>
-  </div>
-</aside>
 
 <div class="forge-holiday-banner">
   <img src="./The%20Forge%20Bethlehem%20star%20Christmas%20banner.png" alt="Merry Christmas and Happy New Year from The Forge, with the nativity and Isaiah 9:6">
@@ -595,23 +564,6 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
       <p>Special gatherings may include worship, teaching, testimonies, physical challenges, prayer, confession, baptism and times of response to God.</p>
     </div>
 
-    <!-- Christmas at The Forge — December 11, 2026 -->
-    <article id="christmas-at-the-forge" class="event-feature">
-      <a class="event-image christmas-event-image" href="christmas-at-the-forge-signup.html" aria-label="Sign up for the Christmas at The Forge kids event">
-        <img src="Christmas%20at%20The%20Forge%20Kids%20Event.png" alt="Christmas at The Forge Kids Event: December 11, 5:30 to 7:30 PM, Christmas craft, the story of Jesus's birth, hot cocoa and snacks" loading="lazy">
-      </a>
-      <div class="event-copy">
-        <span>FRIDAY, DECEMBER 11 · 5:30–7:30 PM</span>
-        <h3>CHRISTMAS AT THE FORGE</h3>
-        <p><strong>KIDS EVENT!</strong><br>Christmas Craft<br>The Story of Jesus’s Birth<br>Hot Cocoa and snacks will be served.</p>
-        <p><strong>Come dressed in pajamas or something comfy!</strong></p>
-        <div class="christmas-cta-row">
-          <a class="btn primary" href="christmas-at-the-forge-signup.html">CLICK HERE TO SIGN UP</a>
-          <a class="btn secondary" href="Christmas%20at%20The%20Forge%20Kids%20Event.png" target="_blank" rel="noopener noreferrer">VIEW CHRISTMAS FLYER</a>
-        </div>
-      </div>
-    </article>
-
     <div class="event-feature">
       <div class="event-image"><img src="forge-men-huddle.jpg" alt="Men in a prayer huddle at The Forge"></div>
       <div class="event-copy">
@@ -638,7 +590,7 @@ footer{border-top:1px solid var(--line);background:#050505;padding:32px 0}.foote
         <div class="month-calendar-wrap">
           <div class="month-calendar" aria-label="December 2026 calendar">
             <div class="calendar-dow">SUN</div><div class="calendar-dow">MON</div><div class="calendar-dow">TUE</div><div class="calendar-dow">WED</div><div class="calendar-dow">THU</div><div class="calendar-dow">FRI</div><div class="calendar-dow">SAT</div>
-            <div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day"><div class="day-number">1</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">2</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">3</div></div><div class="calendar-day"><div class="day-number">4</div></div><div class="calendar-day"><div class="day-number">5</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">6</div></div><div class="calendar-day"><div class="day-number">7</div></div><div class="calendar-day"><div class="day-number">8</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">9</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">10</div></div><div class="calendar-day has-special"><div class="day-number">11</div><div class="calendar-event kids-event christmas-kids-event"><strong>Christmas at The Forge</strong><span class="desktop-time">5:30–7:30 PM</span><span class="mobile-time">5:30 PM</span><a class="calendar-more" href="#christmas-at-the-forge">MORE INFO</a></div></div><div class="calendar-day"><div class="day-number">12</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">13</div></div><div class="calendar-day"><div class="day-number">14</div></div><div class="calendar-day"><div class="day-number">15</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">16</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">17</div></div><div class="calendar-day"><div class="day-number">18</div></div><div class="calendar-day"><div class="day-number">19</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">20</div></div><div class="calendar-day"><div class="day-number">21</div></div><div class="calendar-day"><div class="day-number">22</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">23</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day has-holiday"><div class="day-number">24</div><div class="calendar-holiday">Christmas Eve</div></div><div class="calendar-day has-holiday"><div class="day-number">25</div><div class="calendar-holiday">Christmas Day</div></div><div class="calendar-day"><div class="day-number">26</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">27</div></div><div class="calendar-day"><div class="day-number">28</div></div><div class="calendar-day"><div class="day-number">29</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">30</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day has-holiday"><div class="day-number">31</div><div class="calendar-holiday">New Year’s Eve</div></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div>
+            <div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day"><div class="day-number">1</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">2</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">3</div></div><div class="calendar-day"><div class="day-number">4</div></div><div class="calendar-day"><div class="day-number">5</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">6</div></div><div class="calendar-day"><div class="day-number">7</div></div><div class="calendar-day"><div class="day-number">8</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">9</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">10</div></div><div class="calendar-day has-special"><div class="day-number">11</div><div id="christmas-at-the-forge" class="calendar-event kids-event christmas-kids-event"><strong>Christmas at The Forge</strong><span class="desktop-time">5:30–7:30 PM</span><span class="mobile-time">5:30 PM</span></div></div><div class="calendar-day"><div class="day-number">12</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">13</div></div><div class="calendar-day"><div class="day-number">14</div></div><div class="calendar-day"><div class="day-number">15</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">16</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">17</div></div><div class="calendar-day"><div class="day-number">18</div></div><div class="calendar-day"><div class="day-number">19</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">20</div></div><div class="calendar-day"><div class="day-number">21</div></div><div class="calendar-day"><div class="day-number">22</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">23</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day has-holiday"><div class="day-number">24</div><div class="calendar-holiday">Christmas Eve</div></div><div class="calendar-day has-holiday"><div class="day-number">25</div><div class="calendar-holiday">Christmas Day</div></div><div class="calendar-day"><div class="day-number">26</div><div class="calendar-event"><strong>Men’s Workout</strong><span>5:30 AM</span></div><div class="calendar-event"><strong>Bible Study</strong><span>6:30 AM</span></div></div><div class="calendar-day"><div class="day-number">27</div></div><div class="calendar-day"><div class="day-number">28</div></div><div class="calendar-day"><div class="day-number">29</div><div class="calendar-event"><strong>Men’s Worship & Prayer</strong><span>7:30 PM</span></div></div><div class="calendar-day"><div class="day-number">30</div><div class="calendar-event"><strong>Women’s Bible Study</strong><span>7:30 PM</span></div></div><div class="calendar-day has-holiday"><div class="day-number">31</div><div class="calendar-holiday">New Year’s Eve</div></div><div class="calendar-day empty" aria-hidden="true"></div><div class="calendar-day empty" aria-hidden="true"></div>
           </div>
         </div>
       </article>
